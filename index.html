@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <div class="nav container">
+    <div class="nav-menu">
+      <div id="menu"><img src="menu.png" height="20px" width="20px"></div>
+      <div id="logo"><img src="trello.png" height="22px" width="22px"></div>
+    </div>
+    <div class="center-box">
+      <div class="search-box"><img src="search.png" class="icon"><input type="text" size="110" placeholder="Search"></div>
+      <div class="create-btn"><button>Create</button></div>
+    </div>
+    <div class="nav-opt">
+      <img src="sound.png" height="20px" width="20px">
+      <img src="bell.png" height="20px" width="20px">
+      <img src="help.png" height="20px" width="20px">
+    </div>
+    <div id="symbol"><img src="symbol.png" height="28px" width="28px"></div>
+  </div>
+
+  <h2>My Board</h2>
+  <div class="board" id="board">
+    <!-- Default Lists -->
+    <div class="list">
+      <h3>To Do</h3>
+      <div class="task-input">
+        <input type="text" id="todo-input" placeholder="Add a task...">
+        <button onclick="addTask('todo')">+</button>
+      </div>
+      <div id="todo-tasks" class="task-container"></div>
+    </div>
+
+    <div class="list">
+      <h3>Doing</h3>
+      <div class="task-input">
+        <input type="text" id="doing-input" placeholder="Add a task...">
+        <button onclick="addTask('doing')">+</button>
+      </div>
+      <div id="doing-tasks" class="task-container"></div>
+    </div>
+
+    <div class="list">
+      <h3>Done</h3>
+      <div class="task-input">
+        <input type="text" id="done-input" placeholder="Add a task...">
+        <button onclick="addTask('done')">+</button>
+      </div>
+      <div id="done-tasks" class="task-container"></div>
+    </div>
+
+    <!-- Add New List Button -->
+    <button class="add-list" onclick="addNewList()">+ Add another list</button>
+  </div>
+
+  <script src="index.js"></script>
+
+</body>
+</html>
